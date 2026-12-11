@@ -11,15 +11,16 @@ NovaIPTV ne fournit aucune chaîne ni aucun film : tu utilises ton propre abonne
 3. Dans Downloader, tape l'adresse :
 
    ```
-   github.com/OhMyCrypt/novaiptv/releases/latest/download/tv.apk
+   is.gd/novaiptvtv
    ```
+
+   (adresse complète : `github.com/OhMyCrypt/novaiptv/releases/latest/download/tv.apk`)
 
 4. Installe, puis ouvre NovaIPTV et scanne le QR code avec ton téléphone pour connecter ton abonnement.
 
 ## Installer sur un téléphone Android
 
-Ouvre ce lien depuis le téléphone, puis autorise l'installation :
-<https://github.com/OhMyCrypt/novaiptv/releases/latest/download/android.apk>
+Ouvre ce lien depuis le téléphone, puis autorise l'installation : <https://is.gd/novaphone>
 
 ## Confidentialité
 
